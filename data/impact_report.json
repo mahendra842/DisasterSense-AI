@@ -1,0 +1,10 @@
+{
+  "total_allocation_gap_units": 162474.0,
+  "projected_beneficiaries_served": 514624.0,
+  "planned_procurement_cost_inr": 70033748.0,
+  "estimated_cost_savings_inr": 30014463.43,
+  "response_time_reduction_pct": 50.0,
+  "assumption_baseline_late_delivery_cost_premium_pct": 30.0,
+  "assumption_baseline_response_hours": 72.0,
+  "assumption_model_response_hours": 36.0
+}

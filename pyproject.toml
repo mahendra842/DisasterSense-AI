@@ -1,0 +1,10 @@
+[project]
+name = "disaster-resource-ai"
+version = "0.1.0"
+description = "Predictive resource allocation for disaster and NGO operations"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
